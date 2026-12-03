@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+defaults:
+  run:
+    working-directory: optcg-tracker/optcg-tracker
+
 jobs:
   build:
     runs-on: windows-latest
@@ -17,7 +21,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-          cache: maven
 
       - name: Build jar
         run: mvn -B package
@@ -34,5 +37,5 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           files: |
-            OPTCG-Tracker-windows.zip
-            target/optcg-tracker-*.jar
+            optcg-tracker/optcg-tracker/OPTCG-Tracker-windows.zip
+            optcg-tracker/optcg-tracker/target/optcg-tracker-*.jar
