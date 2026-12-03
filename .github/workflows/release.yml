@@ -9,7 +9,7 @@ permissions:
 
 defaults:
   run:
-    working-directory: optcg-tracker/optcg-tracker
+    working-directory: OPTCG-upload/OPTCG-upload
 
 jobs:
   build:
@@ -37,5 +37,5 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           files: |
-            optcg-tracker/optcg-tracker/OPTCG-Tracker-windows.zip
-            optcg-tracker/optcg-tracker/target/optcg-tracker-*.jar
+            OPTCG-upload/OPTCG-upload/OPTCG-Tracker-windows.zip
+            OPTCG-upload/OPTCG-upload/target/optcg-tracker-*.jar
